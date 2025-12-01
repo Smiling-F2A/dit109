@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystic Oracle - ทำนายดวงชะตา</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <main class="container">
+        <header>
+            <h1>Mystic Oracle</h1>
+            <p>ตั้งจิตอธิษฐาน แล้วเลือกไพ่ 1 ใบ</p>
+        </header>
+
+        <section id="card-stage" class="card-stage">
+            <div class="card-deck">
+                <!-- Cards will be generated here by JS -->
+                <div class="card-back" id="deck-pile">
+                    <div class="inner-design"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reading-area" class="reading-area hidden">
+            <div class="selected-card-container">
+                <div class="card" id="revealed-card">
+                    <div class="card-front">
+                        <div class="card-image-placeholder" id="card-img"></div>
+                        <h2 id="card-name">The Fool</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="interpretation">
+                <h3 id="card-title">การเริ่มต้นใหม่</h3>
+                <p id="card-desc">ช่วงเวลาแห่งการเริ่มต้นใหม่ การผจญภัยที่น่าตื่นเต้น...</p>
+                <div class="keywords">
+                    <span>อิสระ</span>
+                    <span>ไร้เดียงสา</span>
+                    <span>ศักยภาพ</span>
+                </div>
+                <button onclick="resetReading()" class="reset-btn">ทำนายอีกครั้ง</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

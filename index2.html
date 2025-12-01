@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Web Page</title>
+    </head>
+    
+<body>
+        <input type="number" id="num1" value="0">
+        <select name="" id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <input type="number" id="num2" value="0">
+        <button type="button" onclick="add()">Add</button>
+        <p id="result"></p>
+        <script>
+            function add() {
+                let num1 = document.getElementById("num1").value;
+                let num2 = document.getElementById("num2").value;;
+                let operator = document.getElementById("operator").value;
+                let sum = parseInt(num1) operator parseInt(num2);
+                document.getElementById("result").innerHTML = sum;
+            }
+        </script>
+</body>
+</html>
